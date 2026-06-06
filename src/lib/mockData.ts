@@ -1,0 +1,360 @@
+// ─── Mock Data for Galatasaray Homepage Redesign ───────────────────────────
+
+export const heroSlides = [
+  {
+    id: 1,
+    category: "Kulüp",
+    title: "İlk Yönetim Kurulu Toplantısı ve Görev Dağılımı Gerçekleştirildi",
+    excerpt: "Yeni sezonun başlamasıyla birlikte Galatasaray Spor Kulübü Yönetim Kurulu ilk toplantısını yaptı ve görev dağılımları belirlendi.",
+    date: "3 Haziran 2026",
+    image: "/images/hero-1.jpg",
+    color: "#8B1A1A",
+  },
+  {
+    id: 2,
+    category: "Voleybol",
+    title: "CEV Cup Şampiyonu Galatasaray Daikin! Tarihî Zafer Avrupa'da",
+    excerpt: "Kadın voleybol takımımız CEV Cup finalinde rakibini 3-1 mağlup ederek Avrupa şampiyonluğunu kazandı.",
+    date: "2 Haziran 2026",
+    image: "/images/hero-2.jpg",
+    color: "#4A0A4A",
+  },
+  {
+    id: 3,
+    category: "Futbol",
+    title: "Süper Lig'de Okan Buruk Damgası: Şampiyonluk Yolunda Liderlik",
+    excerpt: "Teknik direktörümüz Okan Buruk yönetiminde Galatasaray, Süper Lig'de liderliğini sürdürerek şampiyonluğa olan inancını pekiştirdi.",
+    date: "1 Haziran 2026",
+    image: "/images/hero-3.jpg",
+    color: "#1A1A4A",
+  },
+  {
+    id: 4,
+    category: "Bilet",
+    title: "VIP Koltuk 2026-2027 Sezonu Genel Satışları Devam Ediyor",
+    excerpt: "Gelecek sezonun VIP koltuk satışları tüm taraftarlarımıza açık! RAMS Park'ta en iyi deneyim için şimdi yerinizi alın.",
+    date: "31 Mayıs 2026",
+    image: "/images/hero-4.jpg",
+    color: "#1A3A1A",
+  },
+];
+
+export const featuredHeadlines = [
+  { id: 1, category: "Basketbol", title: "Galatasaray Fuzul Playoff Final Serisinde", time: "2 saat önce" },
+  { id: 2, category: "Voleybol", title: "Özlem Yıldız'dan Avrupa'da Gümüş Madalya", time: "4 saat önce" },
+  { id: 3, category: "Atletizm", title: "İsmail Nezir'den Polonya'da İkincilik Derecesi", time: "6 saat önce" },
+  { id: 4, category: "Kulüp", title: "Yönetim Kurulu Sezon Hedeflerini Açıkladı", time: "1 gün önce" },
+];
+
+export const latestNews = [
+  {
+    id: 1,
+    category: "Futbol",
+    title: "Galatasaray Yeni Sezon Forma Tasarımlarını Tanıttı",
+    excerpt: "2026-2027 sezonu formaları büyük ilgi gördü. Geleneksel sarı-kırmızı renkler modern dokunuşlarla buluştu.",
+    date: "3 Haziran 2026",
+    image: "/images/news-1.jpg",
+    featured: true,
+  },
+  {
+    id: 2,
+    category: "Su Topu",
+    title: "Galatasarayımız Su Topu Final Serisinde Güçlü Başladı",
+    excerpt: "Su topu takımımız playoff yarı finalinde rakibini 14-8 mağlup ederek finale yükseldi.",
+    date: "3 Haziran 2026",
+    image: "/images/news-2.jpg",
+    featured: false,
+  },
+  {
+    id: 3,
+    category: "Basketbol",
+    title: "Göztepe 17-12 Galatasaray Zena — Playoff Hayal Kırıklığı",
+    excerpt: "Basketbol takımımız playoff çeyrek finalinde rakibine yenilerek turnuvaya veda etti.",
+    date: "2 Haziran 2026",
+    image: "/images/news-3.jpg",
+    featured: false,
+  },
+  {
+    id: 4,
+    category: "Basketbol",
+    title: "Galatasaray Kız Basketbol Altyapısından Büyük Başarı",
+    excerpt: "Kız basketbol altyapı takımımız Türkiye şampiyonasında finale yükseldi.",
+    date: "2 Haziran 2026",
+    image: "/images/news-4.jpg",
+    featured: false,
+  },
+  {
+    id: 5,
+    category: "Basketbol",
+    title: "Galatasaray Fuzul 85-64 Bağcılar — Mükemmel Galibiyet",
+    excerpt: "Basketbol takımımız Bağcılar karşısında üstün bir performans sergileyerek galip geldi.",
+    date: "1 Haziran 2026",
+    image: "/images/news-5.jpg",
+    featured: false,
+  },
+  {
+    id: 6,
+    category: "Basketbol",
+    title: "Beşiktaş Gain 71-68 Galatasaray MCT — Dev Derbide Yenilgi",
+    excerpt: "Basketbol takımımız derbide son saniyelerde yenilerek liderlik koltuğunu kaptırdı.",
+    date: "1 Haziran 2026",
+    image: "/images/news-6.jpg",
+    featured: false,
+  },
+  {
+    id: 7,
+    category: "Voleybol",
+    title: "Özlem Yıldız'dan Avrupa Şampiyonasında Gümüş Madalya",
+    excerpt: "Milli voleybolcumuz Özlem Yıldız, Avrupa Şampiyonası'nda gümüş madalya kazanarak tarihe geçti.",
+    date: "31 Mayıs 2026",
+    image: "/images/news-7.jpg",
+    featured: false,
+  },
+  {
+    id: 8,
+    category: "Atletizm",
+    title: "İsmail Nezir'den Polonya'da İkincilik Derecesi",
+    excerpt: "Atletizm şubemizin değerli sporcusu İsmail Nezir, Polonya'daki uluslararası yarışmada ikinci oldu.",
+    date: "31 Mayıs 2026",
+    image: "/images/news-8.jpg",
+    featured: false,
+  },
+  {
+    id: 9,
+    category: "Kulüp",
+    title: "Vefat ve Başsağlığı: İsmail Haluk Üner",
+    excerpt: "Kulübümüzün değerli üyesi ve eski yöneticisi İsmail Haluk Üner hayatını kaybetti. Ailesine başsağlığı dileriz.",
+    date: "30 Mayıs 2026",
+    image: "/images/news-9.jpg",
+    featured: false,
+  },
+  {
+    id: 10,
+    category: "Futbol",
+    title: "Maça Doğru | Galatasaray Fuzul vs Fenerbahçe",
+    excerpt: "Sezonun en kritik derbisine saatler kala iki takımın istatistikleri ve maç önü değerlendirmesi.",
+    date: "30 Mayıs 2026",
+    image: "/images/news-10.jpg",
+    featured: false,
+  },
+];
+
+export const matches = {
+  previous: {
+    competition: "Süper Lig",
+    competitionLogo: "🏆",
+    homeTeam: { name: "Galatasaray", shortName: "GS", score: 3 },
+    awayTeam: { name: "Trabzonspor", shortName: "TS", score: 1 },
+    date: "31 Mayıs 2026",
+    venue: "RAMS Park",
+    isHome: true,
+  },
+  next: {
+    competition: "Süper Lig",
+    competitionLogo: "🏆",
+    homeTeam: { name: "Galatasaray", shortName: "GS" },
+    awayTeam: { name: "Fenerbahçe", shortName: "FB" },
+    date: "2026-06-08T20:00:00",
+    venue: "Ali Sami Yen Spor Kompleksi RAMS Park",
+    matchday: "37. Hafta",
+    ticketUrl: "#",
+    isHome: true,
+  },
+  upcoming: [
+    { id: 1, competition: "Süper Lig", homeTeam: "Galatasaray", awayTeam: "Fenerbahçe", date: "8 Haz", time: "20:00", isHome: true },
+    { id: 2, competition: "Süper Lig", homeTeam: "Beşiktaş", awayTeam: "Galatasaray", date: "15 Haz", time: "17:00", isHome: false },
+    { id: 3, competition: "UEFA CL Elemeleri", homeTeam: "Galatasaray", awayTeam: "TBD", date: "24 Haz", time: "21:00", isHome: true },
+  ],
+};
+
+export const videos = [
+  {
+    id: 1,
+    title: "CEV Cup Final Maç Özeti | Galatasaray Daikin vs VakıfBank",
+    duration: "12:34",
+    category: "Maç Özeti",
+    date: "2 Haziran 2026",
+    image: "/images/video-1.jpg",
+    featured: true,
+    views: "245K",
+  },
+  {
+    id: 2,
+    title: "Okan Buruk Maç Sonu Basın Toplantısı",
+    duration: "8:21",
+    category: "Röportaj",
+    date: "1 Haziran 2026",
+    image: "/images/video-2.jpg",
+    featured: false,
+    views: "89K",
+  },
+  {
+    id: 3,
+    title: "RAMS Park Antrenman | 2026-27 Hazırlıkları",
+    duration: "6:45",
+    category: "Antrenman",
+    date: "31 Mayıs 2026",
+    image: "/images/video-3.jpg",
+    featured: false,
+    views: "63K",
+  },
+  {
+    id: 4,
+    title: "Kamera Arkası | Yeni Sezon Forma Çekimleri",
+    duration: "4:12",
+    category: "Kamera Arkası",
+    date: "30 Mayıs 2026",
+    image: "/images/video-4.jpg",
+    featured: false,
+    views: "142K",
+  },
+];
+
+export const branches = [
+  { id: 1, name: "Futbol", desc: "Süper Lig'in şampiyonu", icon: "⚽", color: "#8B1A1A", memberCount: "800+" },
+  { id: 2, name: "Kadın Futbol", desc: "Türkiye 1. Ligi'nin gücü", icon: "⚽", color: "#8B1A1A", memberCount: "200+" },
+  { id: 3, name: "Basketbol", desc: "BSL'nin devleri", icon: "🏀", color: "#C47000", memberCount: "300+" },
+  { id: 4, name: "Voleybol", desc: "CEV Cup şampiyonları", icon: "🏐", color: "#1A5A8B", memberCount: "200+" },
+  { id: 5, name: "Su Topu", desc: "Suyun aslanları", icon: "🤽", color: "#1A7A4A", memberCount: "150+" },
+  { id: 6, name: "Atletizm", desc: "Hız ve güç", icon: "🏃", color: "#4A1A8B", memberCount: "100+" },
+  { id: 7, name: "Yüzme", desc: "Sonsuz başarılar", icon: "🏊", color: "#1A4A8B", memberCount: "120+" },
+  { id: 8, name: "Akademi", desc: "Geleceğin yıldızları", icon: "🌟", color: "#7A4A1A", memberCount: "500+" },
+  { id: 9, name: "Espor", desc: "Dijital şampiyonlar", icon: "🎮", color: "#4A1A5A", memberCount: "80+" },
+];
+
+export const gsStoreProducts = [
+  { id: 1, name: "2026-27 İç Saha Forması", category: "Forma", price: "₺1.899", badge: "Yeni Sezon", image: "/images/store-1.jpg" },
+  { id: 2, name: "2026-27 Deplasman Forması", category: "Forma", price: "₺1.899", badge: "Yeni Sezon", image: "/images/store-2.jpg" },
+  { id: 3, name: "Antrenman Koleksiyonu T-Shirt", category: "Antrenman", price: "₺849", badge: null, image: "/images/store-3.jpg" },
+  { id: 4, name: "1905 Retro Koleksiyon Forma", category: "Retro", price: "₺2.299", badge: "Sınırlı", image: "/images/store-4.jpg" },
+];
+
+export const heritageStats = [
+  { value: "1905", label: "Kuruluş Yılı", icon: "📜" },
+  { value: "24+", label: "Süper Lig Şampiyonluğu", icon: "🏆" },
+  { value: "2000", label: "UEFA Kupası Galibi", icon: "⭐" },
+  { value: "9", label: "Aktif Branş", icon: "🏅" },
+  { value: "10M+", label: "Dünya Genelinde Taraftar", icon: "❤️" },
+  { value: "1963", label: "İlk Avrupa Maceramız", icon: "🌍" },
+];
+
+export const sponsors = [
+  { name: "RAMS Group", category: "Ana Sponsor" },
+  { name: "Socar", category: "Sponsor" },
+  { name: "Puma", category: "Kit Sponsor" },
+  { name: "Gain", category: "Sponsor" },
+  { name: "Ülker", category: "Sponsor" },
+  { name: "Daikin", category: "Sponsor" },
+  { name: "Acibadem", category: "Sağlık Sponsoru" },
+  { name: "tiktok", category: "Sponsor" },
+  { name: "NGN", category: "Sponsor" },
+  { name: "Dreame", category: "Sponsor" },
+  { name: "HDI", category: "Sponsor" },
+  { name: "Sultan", category: "Sponsor" },
+  { name: "Havit", category: "Sponsor" },
+  { name: "Zena", category: "Sponsor" },
+  { name: "EA Sports", category: "Oyun Sponsoru" },
+  { name: "Lydia", category: "Sponsor" },
+];
+
+export const quickLinks = [
+  { id: 1, label: "YouTube", sublabel: "Galatasaray TV", icon: "▶", href: "#", color: "#FF0000" },
+  { id: 2, label: "GSPara", sublabel: "Kampanyalar", icon: "💳", href: "#", color: "#E8A000" },
+  { id: 3, label: "GSPlus", sublabel: "Özel İçerikler", icon: "⭐", href: "#", color: "#8B1A1A" },
+  { id: 4, label: "GStatı", sublabel: "İstatistikler", icon: "📊", href: "#", color: "#1A5A8B" },
+  { id: 5, label: "Üyelik", sublabel: "Üye Ol", icon: "👤", href: "#", color: "#4A1A8B" },
+  { id: 6, label: "GSStore", sublabel: "Online Mağaza", icon: "🛍", href: "#", color: "#1A7A4A" },
+  { id: 7, label: "Bilet Al", sublabel: "RAMS Park", icon: "🎫", href: "#", color: "#C47000" },
+];
+
+export const navItems = [
+  {
+    label: "Galatasaray SK",
+    href: "#",
+    megaMenu: [
+      { label: "Başkan", href: "#" },
+      { label: "Yönetim Kurulu", href: "#" },
+      { label: "Kulüp Tarihçesi", href: "#" },
+      { label: "Tesisler", href: "#" },
+      { label: "Kurucu Okul", href: "#" },
+      { label: "İletişim", href: "#" },
+    ],
+  },
+  {
+    label: "Futbol",
+    href: "#",
+    megaMenu: [
+      { label: "Erkek Futbol Takımı", href: "#" },
+      { label: "Kadın Futbol Takımı", href: "#" },
+      { label: "Futbol Akademisi", href: "#" },
+      { label: "Fikstür", href: "#" },
+      { label: "Puan Durumu", href: "#" },
+      { label: "Oyuncular", href: "#" },
+      { label: "Teknik Ekip", href: "#" },
+    ],
+  },
+  {
+    label: "Basketbol",
+    href: "#",
+    megaMenu: [
+      { label: "Erkek Basketbol", href: "#" },
+      { label: "Kadın Basketbol", href: "#" },
+      { label: "Basketbol Akademisi", href: "#" },
+      { label: "Fikstür", href: "#" },
+      { label: "Oyuncular", href: "#" },
+    ],
+  },
+  { label: "Voleybol", href: "#", megaMenu: [] },
+  { label: "Branşlar", href: "#", megaMenu: [] },
+  { label: "Tesisler", href: "#", megaMenu: [] },
+  { label: "GSStore", href: "#", megaMenu: [] },
+  { label: "Tarihçe", href: "#", megaMenu: [] },
+  {
+    label: "Taraftar",
+    href: "#",
+    megaMenu: [
+      { label: "GSPlus", href: "#" },
+      { label: "Üyelik", href: "#" },
+      { label: "Biletler", href: "#" },
+      { label: "Mobil Uygulama", href: "#" },
+      { label: "Taraftar Kart", href: "#" },
+      { label: "GSPara", href: "#" },
+    ],
+  },
+];
+
+export const footerLinks = {
+  kulüp: [
+    { label: "Galatasaray SK", href: "#" },
+    { label: "Tarihçe", href: "#" },
+    { label: "Tesisler", href: "#" },
+    { label: "Yönetim", href: "#" },
+    { label: "İletişim", href: "#" },
+  ],
+  branşlar: [
+    { label: "Futbol", href: "#" },
+    { label: "Basketbol", href: "#" },
+    { label: "Voleybol", href: "#" },
+    { label: "Diğer Branşlar", href: "#" },
+    { label: "Spor Okulları", href: "#" },
+  ],
+  taraftar: [
+    { label: "GSPlus", href: "#" },
+    { label: "Üyelik", href: "#" },
+    { label: "Biletler", href: "#" },
+    { label: "GSStore", href: "#" },
+    { label: "Galatasaray YouTube", href: "#" },
+  ],
+  medya: [
+    { label: "Haberler", href: "#" },
+    { label: "GSTV", href: "#" },
+    { label: "Foto Galeri", href: "#" },
+    { label: "Videolar", href: "#" },
+  ],
+  kurumsal: [
+    { label: "Sportif A.Ş.", href: "#" },
+    { label: "Kişisel Verilerin Korunması", href: "#" },
+    { label: "Gizlilik Politikası", href: "#" },
+    { label: "Kullanım Şartları", href: "#" },
+  ],
+};
